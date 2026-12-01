@@ -1,16 +1,16 @@
 {
-  "version": "v0.25.3",
-  "publishedAt": "2026-11-18",
-  "notes": "v0.25.3：写歌新增快速（INT8）与质量（BF16）两档，默认快速并可按卡记忆；新增 oldx Qwen 2.1 人物替换 LoRA 资源卡（魔搭自托管）。",
+  "version": "v999.0.0",
+  "publishedAt": "2026-12-01",
+  "notes": "旧版公测画布永久停更，正式版本即将发布！",
   "repository": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas",
   "downloadUrl": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas/resolve/master/patches/update-bridge.zip",
   "mirrors": {
     "modelscope": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas"
   },
   "patch": {
-    "url": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas/resolve/master/patches/v0.25.3.zip",
-    "sha256": "5a96de27497f9a5213f0bd80461b9337e1e41fec50045e157ba4a479feab4b07",
-    "size": 210547524
+    "url": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas/resolve/master/patches/v999.0.0.zip",
+    "sha256": "e504a1616786d27cd9f7ef80b9554d4b61e19e7644ef71b2d417186b706c26fb",
+    "size": 4765397
   },
   "bridge": {
     "url": "https://modelscope.cn/datasets/shensanshu/ComfyUI-Local-Infinite-Canvas/resolve/master/patches/update-bridge.zip",
